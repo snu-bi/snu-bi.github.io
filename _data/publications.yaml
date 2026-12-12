@@ -404,6 +404,70 @@
 
 # selected publications
 
+- id: 2027-kshin-forgetting-ac
+  title: 'Where Does Forgetting Live in Actor–Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning'
+  authors:
+  - Kisung Shin
+  - Changhoon Jeong
+  - Hanwool Sul
+  - Byoung-Tak Zhang
+  publisher: AAAI 2027
+  year: 2027
+  link:
+  image:
+  buttons: []
+
+- id: 2027-sjjeong-dialogmem
+  title: 'DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments'
+  authors:
+  - Seongjun Jeong
+  - Junghyun Kim
+  - Gi-Cheon Kang
+  - Byoung-Tak Zhang
+  publisher: AAAI 2027
+  year: 2027
+  link: https://arxiv.org/abs/2610.24767
+  image:
+  buttons:
+  - type: preprint
+    text: arXiv
+    link: https://arxiv.org/abs/2610.24767
+
+- id: 2027-hwsul-video-itm
+  title: 'Reframing Video Inverse Tone Mapping as Blind Posterior Inference via Latent Luminance Supervision'
+  authors:
+  - Hanwool Sul
+  - Changhoon Jeong
+  - Kisung Shin
+  - Bomseok Park
+  - Donghoon Cha
+  - Hansl von Kwon
+  - DoHyung Ku
+  - Byoung-Tak Zhang
+  publisher: AAAI 2027
+  year: 2027
+  link: https://arxiv.org/abs/2611.15146
+  image:
+  buttons:
+  - type: preprint
+    text: arXiv
+    link: https://arxiv.org/abs/2611.15146
+
+- id: 2027-jhryu-aaf
+  title: 'Goal-Conditioned Successor-Measure Estimation via Absorbing-Atom Factorization'
+  authors:
+  - Je-Hwan Ryu
+  - Minsu Lee
+  - Byoung-Tak Zhang
+  publisher: AAAI 2027
+  year: 2027
+  link: https://arxiv.org/abs/2612.16991
+  image:
+  buttons:
+  - type: preprint
+    text: arXiv
+    link: https://arxiv.org/abs/2612.16991
+
 - id: 2026-jkim-eckconv
   title: 'Learning Coordinate-based Convolutional Kernels for Continuous SE(3) Equivariant and Efficient Point Cloud Analysis'
   authors:
