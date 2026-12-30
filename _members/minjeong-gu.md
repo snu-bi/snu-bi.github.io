@@ -4,7 +4,7 @@ aliases:
 - Min Jeong Gu
 - mjgu
 description: ''
-image: images/photo.jpg
+image: images/minjeong-gu.png
 links:
   email: mjgu@bi.snu.ac.kr
 name: Min Jeong Gu
